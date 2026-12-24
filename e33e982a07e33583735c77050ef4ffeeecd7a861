@@ -1,0 +1,140 @@
+assets/action-f2b167c7.js
+  h_3070dc1062bb3b 1
+assets/activityBar-4c855794.js
+  h_3070dc1062bb3b 1
+assets/auxiliaryBar-6e3df734.js
+  h_3070dc1062bb3b 1
+assets/builtin-4b4d29bd.js
+  h_3070dc1062bb3b 1
+assets/colorTheme-aff850cf.js
+  h_3070dc1062bb3b 1
+assets/contextMenu-b0d90133.js
+  h_3070dc1062bb3b 1
+assets/cssMode-48b4d719.js
+  h_3070dc1062bb3b 1
+assets/editor-0bfc9140.js
+  h_3070dc1062bb3b 1
+assets/editorTree-7ff2f4b4.js
+  h_3070dc1062bb3b 1
+assets/explorer-032c04f2.js
+  h_3070dc1062bb3b 1
+assets/extension-c1772814.js
+  h_3070dc1062bb3b 1
+assets/flink-ab4ee6f0.js
+  h_3070dc1062bb3b 1
+assets/flink.worker-33a5aab2.js
+  h_3070dc1062bb3b 1,5,7-10,12,16,20-27,32-36,38-43,46,49,51-53
+assets/folderTree-456574b2.js
+  h_3070dc1062bb3b 1
+assets/freemarker2-c6887762.js
+  h_3070dc1062bb3b 1
+assets/generic-f113241b.js
+  h_3070dc1062bb3b 1
+assets/generic.worker-7a5b2adf.js
+  h_3070dc1062bb3b 50
+assets/handlebars-ceac202d.js
+  h_3070dc1062bb3b 1
+assets/hive-c794ca8f.js
+  h_3070dc1062bb3b 1
+assets/hive.worker-9a2448b4.js
+  h_3070dc1062bb3b 50
+assets/html-e75a94ba.js
+  h_3070dc1062bb3b 1
+assets/htmlMode-490d9f45.js
+  h_3070dc1062bb3b 1
+assets/impala-d22b6d41.js
+  h_3070dc1062bb3b 1
+assets/impala.worker-1781fc87.js
+  h_3070dc1062bb3b 50
+assets/index-40990ca3.js
+  h_3070dc1062bb3b 1
+assets/index-89ce43c8.js
+  h_3070dc1062bb3b 1,9,17,25,33-34,37-38,40,53,61,66-67,75-76,78,80,84,88-89,119-120,146-149,155-160,171,175-178,180,184,187,210,214,217,230,232-234,238,240-241,244,246,260-268,270-276,279-280,282-289,350,390,433-439,441-443,447,451-467,469-470,476-477,479-487,489-490,494-496,498-500,502-503,505-506,508,510-521,527,531-533,549-552,561-562,564,566-567,570,576,580,613-619,621-622,624-627,631-636,638-641,645,650-652,654-655,661-662,667,673-687,689-703,742-743,750-751,1113,1115,1117-1119,1123-1124,1126-1128,1130,1132-1134,1139,1144,1149,1154,1159,1164-1165,1167-1168,1171-1176,1178-1181,1184,1189-1193,1196-1197,1204,1225-1229,1237,1242-1245,1247
+assets/index-bf083fb3.js
+  h_3070dc1062bb3b 1
+assets/index-dbc361c8.js
+  h_3070dc1062bb3b 1
+assets/index-eaf035af.js
+  h_3070dc1062bb3b 1
+assets/javascript-33ce2ba0.js
+  h_3070dc1062bb3b 1
+assets/jsonMode-ac705a83.js
+  h_3070dc1062bb3b 1
+assets/keyboardFocus-d075dd28.js
+  h_3070dc1062bb3b 1
+assets/layout-2359b574.js
+  h_3070dc1062bb3b 1
+assets/liquid-bc3b6232.js
+  h_3070dc1062bb3b 1
+assets/locale-21f8714c.js
+  h_3070dc1062bb3b 1
+assets/mdx-d2227183.js
+  h_3070dc1062bb3b 1
+assets/menuBar-f1411cc2.js
+  h_3070dc1062bb3b 1
+assets/module-6b7f4d9d.js
+  h_3070dc1062bb3b 1
+assets/monaco-e29f79b1.js
+  h_3070dc1062bb3b 1
+assets/mysql-943ac64a.js
+  h_3070dc1062bb3b 1
+assets/mysql.worker-72ae580e.js
+  h_3070dc1062bb3b 50
+assets/notification-cd2a953c.js
+  h_3070dc1062bb3b 1
+assets/output-5a42fc19.js
+  h_3070dc1062bb3b 1
+assets/panel-254f0d7e.js
+  h_3070dc1062bb3b 1
+assets/pgsql-616813da.js
+  h_3070dc1062bb3b 1
+assets/pgsql.worker-4ebd45da.js
+  h_3070dc1062bb3b 50
+assets/python-212a75a7.js
+  h_3070dc1062bb3b 1
+assets/razor-250464c7.js
+  h_3070dc1062bb3b 1
+assets/search-07b37655.js
+  h_3070dc1062bb3b 1
+assets/setting-74073b01.js
+  h_3070dc1062bb3b 1
+assets/setupLanguageMode-cb0e7943.js
+  h_3070dc1062bb3b 1
+assets/sidebar-53f4aecd.js
+  h_3070dc1062bb3b 1
+assets/spark-53cae92b.js
+  h_3070dc1062bb3b 1
+assets/spark.worker-37fe481e.js
+  h_3070dc1062bb3b 1,5,7-12,16,20-27,32-36,38-41,49-51
+assets/statusBar-8f12730d.js
+  h_3070dc1062bb3b 1
+assets/textmate-29c9ba3b.js
+  h_3070dc1062bb3b 1
+assets/trino-b4ce178d.js
+  h_3070dc1062bb3b 1
+assets/trino.worker-e24f69c4.js
+  h_3070dc1062bb3b 1,5,7,20-21,23-27,32-36,38-39,41,49-51
+assets/tsMode-fe372ce5.js
+  h_3070dc1062bb3b 1
+assets/typescript-596d4009.js
+  h_3070dc1062bb3b 1
+assets/useMonaco-9b280266.js
+  h_3070dc1062bb3b 1
+assets/xml-fcf1f3df.js
+  h_3070dc1062bb3b 1
+assets/yaml-3c67c3ae.js
+  h_3070dc1062bb3b 1
+index.html
+  h_3070dc1062bb3b 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e33e982a07e33583735c77050ef4ffeeecd7a861",
+  "prompts": {},
+  "humans": {
+    "h_3070dc1062bb3b": {
+      "author": "liuxy0551 <liuxy0551@qq.com>"
+    }
+  }
+}
