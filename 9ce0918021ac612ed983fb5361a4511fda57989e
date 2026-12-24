@@ -1,0 +1,26 @@
+package.json
+  h_3070dc1062bb3b 3,107
+pnpm-lock.yaml
+  s_44889690a7f51e::t_7bd8f849981fff 12-13,726-727,2772
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9ce0918021ac612ed983fb5361a4511fda57989e",
+  "prompts": {},
+  "humans": {
+    "h_3070dc1062bb3b": {
+      "author": "liuxy0551 <liuxy0551@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_44889690a7f51e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a71b-ee41-7821-be28-2f7e23d54559",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "liuxy0551 <liuxy0551@qq.com>"
+    }
+  }
+}
