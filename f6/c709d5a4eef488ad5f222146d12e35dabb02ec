@@ -1,0 +1,21 @@
+website/src/workbench/sourceSpace/components/parser/index.tsx
+  s_7be1e39fc98e7b::t_e770613f7b0304 18-20,32
+website/src/services/fileManagerService.ts
+  s_7be1e39fc98e7b::t_e770613f7b0304 99,101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f6c709d5a4eef488ad5f222146d12e35dabb02ec",
+  "prompts": {},
+  "sessions": {
+    "s_7be1e39fc98e7b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a72e-eabb-78d0-9779-96c3498e6913",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "liuxy0551 <liuxy0551@qq.com>"
+    }
+  }
+}
