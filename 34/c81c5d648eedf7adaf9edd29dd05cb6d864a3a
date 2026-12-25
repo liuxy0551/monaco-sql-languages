@@ -1,0 +1,92 @@
+README-zh_CN.md
+  s_bd5272ddabfd41::t_cffa5d91de225d 74
+  s_bd5272ddabfd41::t_f490b66dd920cd 53,58-60,70
+  s_bd5272ddabfd41::t_775a3b31fe61bf 54
+  s_bd5272ddabfd41::t_0461e7238115bc 52,56-57,61-69,71-72
+  s_bd5272ddabfd41::t_d139e8ffcbdb09 55
+  s_bd5272ddabfd41::t_4926b1bdf43052 73,131
+scripts/esm-declarations.js
+  s_bd5272ddabfd41::t_db3abd0dc019ad 1-28
+src/languages/mysql/mysql.snippet.ts
+  s_bd5272ddabfd41::t_0461e7238115bc 1
+AGENTS.md
+  s_bd5272ddabfd41::t_f490b66dd920cd 25,127-129
+  s_bd5272ddabfd41::t_69763896df7d43 111-112,166-167
+  s_bd5272ddabfd41::t_0461e7238115bc 117-118,176-177
+src/languages/spark/spark.snippet.ts
+  s_bd5272ddabfd41::t_0461e7238115bc 1
+README.md
+  s_bd5272ddabfd41::t_0461e7238115bc 52,56-57,61-69,71-72
+  s_bd5272ddabfd41::t_775a3b31fe61bf 54
+  s_bd5272ddabfd41::t_d139e8ffcbdb09 55
+  s_bd5272ddabfd41::t_f490b66dd920cd 53,58-60,70
+  s_bd5272ddabfd41::t_cffa5d91de225d 74
+  s_bd5272ddabfd41::t_65f297be032bb3 73,131
+package.json
+  s_bd5272ddabfd41::t_db3abd0dc019ad 7-8,10
+  s_bd5272ddabfd41::t_b90255db7a089d 38-39
+  s_bd5272ddabfd41::t_96dbede854f0ae 34-37,43-45
+src/main.ts
+  s_bd5272ddabfd41::t_69763896df7d43 1-2
+src/languages/impala/impala.snippet.ts
+  s_bd5272ddabfd41::t_0461e7238115bc 1
+worker-alias.d.ts
+  s_bd5272ddabfd41::t_96dbede854f0ae 1,3,6-7
+  s_bd5272ddabfd41::t_f490b66dd920cd 4-5
+  s_bd5272ddabfd41::t_265429738f745e 2
+src/fillers/monaco-editor-core.ts
+  s_bd5272ddabfd41::t_265429738f745e 6-7
+src/languages/flink/flink.snippet.ts
+  s_bd5272ddabfd41::t_0461e7238115bc 1
+src/fillers/monaco-editor-core.types.d.ts
+  s_bd5272ddabfd41::t_265429738f745e 1-2
+src/workerManager.ts
+  s_bd5272ddabfd41::t_de051353679cf8 16-17,33
+  s_bd5272ddabfd41::t_30ad055ae706c6 56-62,108-111,119-122,126-129,134-137,139
+  s_bd5272ddabfd41::t_ecf42b17708c80 13
+  s_bd5272ddabfd41::t_d139e8ffcbdb09 15,24-25,35,37-39,48-49
+  s_bd5272ddabfd41::t_159fe311fadf5a 50-52
+  s_bd5272ddabfd41::t_08e9ed1be0be24 26-32,36
+  s_bd5272ddabfd41::t_cffa5d91de225d 12,14,18-23,34
+  s_bd5272ddabfd41::t_96dbede854f0ae 40-47,53-55,63-64,112-118,123-125
+  s_bd5272ddabfd41::t_b3bd1156a81cd1 3-9
+src/languages/trino/trino.snippet.ts
+  s_bd5272ddabfd41::t_0461e7238115bc 1
+src/test/workerManager.test.ts
+  s_bd5272ddabfd41::t_3fcfe294a9a97d 28,125-165
+  s_bd5272ddabfd41::t_b3bd1156a81cd1 7-19,29,47,65-105,120-122,124
+  s_bd5272ddabfd41::t_58e0c2b3d6583f 106-119
+  s_bd5272ddabfd41::t_a6303aa780fe87 3,20-27,30-46,48-64,123
+  s_bd5272ddabfd41::t_8c9d08fda6cb98 1-2
+  s_bd5272ddabfd41::t_acf8b593303d08 4-6
+worker-alias.cjs
+  s_bd5272ddabfd41::t_265429738f745e 2,4,9,13,17
+  s_bd5272ddabfd41::t_f490b66dd920cd 14-15,18-20
+  s_bd5272ddabfd41::t_96dbede854f0ae 1,3,5-8,10-12,16,21
+src/fillers/monaco-editor-preload.ts
+  s_bd5272ddabfd41::t_69763896df7d43 1-5
+src/languages/hive/hive.snippet.ts
+  s_bd5272ddabfd41::t_0461e7238115bc 1
+src/languages/pgsql/pgsql.snippet.ts
+  s_bd5272ddabfd41::t_0461e7238115bc 1
+src/languageFeatures.ts
+  s_bd5272ddabfd41::t_265429738f745e 5
+src/languages/generic/generic.snippet.ts
+  s_bd5272ddabfd41::t_0461e7238115bc 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "34c81c5d648eedf7adaf9edd29dd05cb6d864a3a",
+  "prompts": {},
+  "sessions": {
+    "s_bd5272ddabfd41": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a77f-2e03-7110-aba1-fccb11e1ca69",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "liuxy0551 <liuxy0551@qq.com>"
+    }
+  }
+}
