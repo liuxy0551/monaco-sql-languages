@@ -1,0 +1,67 @@
+src/monaco.contribution.ts
+  s_fc16df23f402f7::t_80b40cd7c657d7 1,8-36
+  s_fc16df23f402f7::t_4b199bd4fdad41 37
+icons.css
+  s_fc16df23f402f7::t_617ba9ac3eb523 3-14,19-30,35-46,51-62,67-78,83-94,99-110,115-126
+  s_fc16df23f402f7::t_f7b3f143525c4a 1-2,15-18,31-34,47-50,63-66,79-82,95-98,111-114,127-134
+test/setup.js
+  s_fc16df23f402f7::t_fd4cb0f6a95a19 34-37,40-48
+website/src/languages/helpers/dbMetaProvider.ts
+  s_fc16df23f402f7::t_30a0b45f7f2fd0 138-140
+  s_fc16df23f402f7::t_fe6dec9a72214b 131,136-137
+  s_fc16df23f402f7::t_7c98bbe6b453be 10,130,132-135,141-143
+  s_fc16df23f402f7::t_e42a4923c7431c 2,42,61,81,101,121,168
+  s_fc16df23f402f7::t_53a0ebd1b81dba 144-145
+documents/integrate-esm.zh-CN.md
+  s_fc16df23f402f7::t_203c9555e06be1 30,33,38,41,46,49,54,57,62,65,70,73,78,81
+  s_fc16df23f402f7::t_fe6dec9a72214b 89
+website/src/languages/helpers/completionService.ts
+  s_fc16df23f402f7::t_65f6f8fb7221c9 896-903,905-907,932
+  s_fc16df23f402f7::t_7c98bbe6b453be 29,924,926,933,935
+  s_fc16df23f402f7::t_e42a4923c7431c 487,593,654,706,738,842
+  s_fc16df23f402f7::t_fe6dec9a72214b 910,923,925
+  s_fc16df23f402f7::t_5705f54990c044 9-14
+  s_fc16df23f402f7::t_fd4cb0f6a95a19 927-931
+  s_fc16df23f402f7::t_b8f8d10ec00606 16,867-895,904
+  s_fc16df23f402f7::t_617ba9ac3eb523 8,15,17-19,934,936-941,957-962
+documents/integrate-esm.md
+  s_fc16df23f402f7::t_203c9555e06be1 31,34,39,42,47,50,55,58,63,66,71,74,79,82
+  s_fc16df23f402f7::t_fe6dec9a72214b 90
+samples/esm-monaco-webpack-plugin/webpack.config.js
+  s_fc16df23f402f7::t_203c9555e06be1 40,43,48,51,56,59,64,67,72,75,80,83,88,91
+README.md
+  s_fc16df23f402f7::t_ae408d30e43277 217-237
+  s_fc16df23f402f7::t_b0d7ed03ccf458 68-75,78
+samples/esm-monaco-webpack-plugin/src/languageSetup.ts
+  s_fc16df23f402f7::t_203c9555e06be1 2-8
+src/test/completionAdapter.test.ts
+  s_fc16df23f402f7::t_fd4cb0f6a95a19 2,8-9,12-35
+  s_fc16df23f402f7::t_bfb13260ceb966 36
+README-zh_CN.md
+  s_fc16df23f402f7::t_b0d7ed03ccf458 69-76,79
+  s_fc16df23f402f7::t_109d7a40e47d14 217-237
+samples/esm-plain-webpack/src/languageSetup.ts
+  s_fc16df23f402f7::t_203c9555e06be1 4-10
+AGENTS.md
+  s_fc16df23f402f7::t_80b40cd7c657d7 25
+package.json
+  s_fc16df23f402f7::t_c88516f6bbd239 34,38-39
+website/src/languages/index.ts
+  s_fc16df23f402f7::t_80b40cd7c657d7 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "73a81763da611cb1f06fd5ed10423cee05b0967f",
+  "prompts": {},
+  "sessions": {
+    "s_fc16df23f402f7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a77d-78a7-72a3-923b-f6f8fbceca29",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "liuxy0551 <liuxy0551@qq.com>"
+    }
+  }
+}
