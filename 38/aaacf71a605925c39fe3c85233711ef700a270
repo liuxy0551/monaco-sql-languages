@@ -1,0 +1,31 @@
+website/package.json
+  s_805cb74f2f3e9e::t_056ec1fac00277 8
+website/test/monaco.js
+  s_805cb74f2f3e9e::t_056ec1fac00277 1-2
+website/test/completionService.test.js
+  s_805cb74f2f3e9e::t_56da9a9035ad7b 27-36,38-43,79-80,97-98,106-120
+  s_805cb74f2f3e9e::t_bded9391e9ff1d 37,56-58,76-78,95
+  s_805cb74f2f3e9e::t_056ec1fac00277 1-26,44-47,49-55,59-70,72-75,81-93,96,99-105,121-129
+  s_805cb74f2f3e9e::t_20526ec6c8d522 48,71,94
+website/src/languages/helpers/completionService.ts
+  s_805cb74f2f3e9e::t_6e03e960df6c95 43-69,71-73,76-87,904,924-925
+  s_805cb74f2f3e9e::t_a22a04203dd725 8,42,70,74-75,926-927
+AGENTS.md
+  s_805cb74f2f3e9e::t_8d211ff64bb1c6 68,148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "38aaacf71a605925c39fe3c85233711ef700a270",
+  "prompts": {},
+  "sessions": {
+    "s_805cb74f2f3e9e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ad37-327b-7483-9890-230224fc2f3e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "liuxy0551 <liuxy0551@qq.com>"
+    }
+  }
+}
