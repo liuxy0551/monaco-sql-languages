@@ -1,0 +1,51 @@
+README.md
+  s_6bc06b46e5540b::t_8fb3257253fe95 401-402,405
+  s_6bc06b46e5540b::t_6879d948c06569 394,397
+  s_6bc06b46e5540b::t_cc0a981daf847a 403
+  s_6bc06b46e5540b::t_fbc4bb46e0fe58 398
+scripts/dev.js
+  s_6bc06b46e5540b::t_8fb3257253fe95 1-25
+.npmrc
+  s_6bc06b46e5540b::t_6879d948c06569 1
+samples/.npmrc
+  s_6bc06b46e5540b::t_b10e193d0e36ad 1-2
+pnpm-workspace.yaml
+  s_6bc06b46e5540b::t_6879d948c06569 1-2
+AGENTS.md
+  s_6bc06b46e5540b::t_6879d948c06569 139-140
+  s_6bc06b46e5540b::t_86c1705bc36239 42
+README-zh_CN.md
+  s_6bc06b46e5540b::t_8fb3257253fe95 407,410
+  s_6bc06b46e5540b::t_2d842aa1953dfe 408
+  s_6bc06b46e5540b::t_6879d948c06569 400,403
+  s_6bc06b46e5540b::t_a9091d3cdcaa14 404
+package.json
+  s_6bc06b46e5540b::t_8fb3257253fe95 12
+samples/pnpm-workspace.yaml
+  s_6bc06b46e5540b::t_b10e193d0e36ad 1-2
+samples/README.md
+  s_6bc06b46e5540b::t_b10e193d0e36ad 9,13-14,17-18
+samples/README.zh-CN.md
+  s_6bc06b46e5540b::t_b10e193d0e36ad 13-14,17-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4844e45fe054b0bc2bbf551fdfcff6df4a2c599e",
+  "prompts": {},
+  "humans": {
+    "h_3070dc1062bb3b": {
+      "author": "liuxy0551 <liuxy0551@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_6bc06b46e5540b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac88-dbcb-7da2-be83-d61348dd91c4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "liuxy0551 <liuxy0551@qq.com>"
+    }
+  }
+}
