@@ -1,0 +1,22 @@
+src/baseSQLWorker.ts
+  s_9db8da20594895::t_220fd031a39242 12,16,21,27-29,34-36,42-45
+  s_9db8da20594895::t_9af1cde3d1909e 13-15,30-33
+src/test/baseSQLWorker.test.ts
+  s_9db8da20594895::t_b464c571a9a44a 1-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fb422a216eb66a7126d4363a5d203627d142ac97",
+  "prompts": {},
+  "sessions": {
+    "s_9db8da20594895": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b514-52b0-7041-80d6-50ae60f826e3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "liuxy0551 <liuxy0551@qq.com>"
+    }
+  }
+}
